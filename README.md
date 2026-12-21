@@ -5,20 +5,9 @@
   Building AI products that are grounded, measurable, and usable in the real world.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Mathematics-Tianjin%20University-0F766E?style=flat-square" alt="Mathematics at Tianjin University" />
-  <img src="https://img.shields.io/badge/Focus-LLM%20Evaluation%20%C2%B7%20Agents%20%C2%B7%20Applied%20AI-1D4ED8?style=flat-square" alt="Focus areas: LLM Evaluation, Agents, and Applied AI" />
-  <a href="mailto:2369298082@qq.com"><img src="https://img.shields.io/badge/Email-2369298082%40qq.com-B45309?style=flat-square" alt="Email Zewen Zhang" /></a>
-</p>
-
 I'm an undergraduate in **Mathematics and Applied Mathematics** at **Tianjin University** (Class of 2028). I work across **LLM evaluation, agents, and applied AI systems**, and care about the unglamorous parts that make AI usable: the evidence behind an answer, the calibration behind a score, and the guardrail that fails closed.
 
 ## Recent builds
-
-<p align="center">
-  <a href="https://github.com/masic123/balance-dock"><img src="https://raw.githubusercontent.com/masic123/balance-dock/main/docs/images/preview.png" width="76%" alt="BalanceDock: a transparent Windows desktop widget showing demo API balances in a glass card over a generated night landscape" /></a><br/>
-  <sub>BalanceDock preview — all sources and amounts are fictional demo data, over a programmatically generated background.</sub>
-</p>
 
 ### [余额坞 · BalanceDock](https://github.com/masic123/balance-dock) · Windows desktop
 
@@ -34,20 +23,9 @@ Three independently installable plugins for [DeepSeek Harness](https://github.co
 - **Roundtable group chat** — a host model coordinates several models to speak in turn, build on one another, and summarize their discussion.
 - **Sidebar Balance** — shows the logged-in DeepSeek account balance as a compact capsule next to the account row, without storing credentials.
 
-<p align="center">
-  <a href="https://github.com/masic123/dsh-plugins"><img src="https://raw.githubusercontent.com/masic123/dsh-plugins/main/plugins/dsh-group-chat/docs/roundtable-debate.png" width="68%" alt="DeepSeek Harness roundtable group chat with ChatGPT, Gemini, Qwen, Kimi, and a DeepSeek host" /></a><br/>
-  <sub>Roundtable group chat — a virtual demo; the model replies are fictional example data.</sub>
-</p>
-
 ### [masic-echarts-skill](https://github.com/masic123/masic-echarts-skill) · Agent Skill
 
 Most bad charts are chosen before the first pixel is drawn. This skill makes an agent reason about the data and communication goal first, then render publication-ready figures with bundled **Apache ECharts 6.1.0**. It includes **23 built-in chart types**, four bundled extension runtimes, dedicated `paper` / `ppt` / `report` themes, and SVG or high-resolution PNG output. Built-in charts render offline with no `npm install`; online map adapters use your own provider keys.
-
-<p align="center">
-  <a href="https://github.com/masic123/masic-echarts-skill"><img src="https://raw.githubusercontent.com/masic123/masic-echarts-skill/main/assets/previews/paper-grouped-bar.png" width="47%" alt="Publication-style grouped bar chart with three methods across four datasets" /></a>
-  <a href="https://github.com/masic123/masic-echarts-skill"><img src="https://raw.githubusercontent.com/masic123/masic-echarts-skill/main/assets/previews/report-liquidfill.png" width="47%" alt="Report-style liquid-fill gauges showing 86%, 74%, and 92%" /></a><br/>
-  <sub>Synthetic-data previews rendered with the skill: paper-themed grouped bars and an extended report liquid-fill chart.</sub>
-</p>
 
 ## More shipped work
 
