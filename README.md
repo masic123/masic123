@@ -31,7 +31,7 @@ Most bad charts are chosen before the first pixel is drawn. This skill makes an 
 
 - **[LightMoon · 光幕](https://github.com/masic123/lightmoon)** · [Live ↗](https://lightmoonmovie.xyz) — Grounded movie discovery across **20,018** Chinese-language titles, with Web, Android, and Windows clients. **9,981** evidence-backed tags; hybrid FTS5/BM25 + RRF retrieval and model verification cut 3-genre AND errors **10/12 → 0/12**; **20k+ views** and **237 users**.
 
-- **[SSBY IELTS Studio · 莎试笔雅](https://github.com/masic123/ssby-ielts-writing-studio)** · [Live ↗](https://ssbyielt.xyz) — IELTS Academic writing practice with decoupled rubric scoring and RAG coaching. On a grouped blind holdout of 97 essays, MAE went **0.981 → 0.611 (−37.7%)**, ≤0.5-band accuracy **44.4% → 66.7%**, validated with a 10,000× paired bootstrap.
+- **[SSBY IELTS Studio · 莎试笔雅](https://github.com/masic123/ssby-ielts-writing-studio)** · [Live ↗](https://ssbyielt.xyz) — IELTS Academic writing practice with decoupled rubric scoring and RAG coaching. On a grouped blind holdout of 27 essays (70 development, 97 total), MAE went **0.981 → 0.611 (−37.7%)**, ≤0.5-band accuracy **44.4% → 66.7%**, validated with a 10,000× paired bootstrap.
 
 - **[Yiyang CET Studio · 译洋](https://github.com/masic123/yiyang-cet-writing-studio)** · [Live ↗](https://yiyangcet.xyz) — CET-4/6 writing and translation grading across Web, Android, and Windows. MinerU OCR for handwritten answers, v26 evidence-indexed guardrails, goal-isolated coaching, and a shared SQLite task queue; **~200 real users**.
 
