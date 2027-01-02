@@ -17,11 +17,12 @@ A transparent, local-first desktop widget for API account balances. Connect **an
 
 ### [DeepSeek Harness plugins](https://github.com/masic123/dsh-plugins) · Agent workspace
 
-Three independently installable plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), built to make long-running agent sessions easier to steer:
+Four independently installable plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), from steering long-running agent sessions to changing how the workspace looks:
 
 - **Side Question** — `/btw` opens an isolated side thread for quick questions; continue it, stop it, promote it to the main conversation, or archive it.
 - **Roundtable group chat** — a host model coordinates several models to speak in turn, build on one another, and summarize their discussion.
 - **Sidebar Balance** — shows the logged-in DeepSeek account balance as a compact capsule next to the account row, without storing credentials.
+- **Wizarding Theme** — a pure-appearance theme with night-sky and parchment palettes, a moonlit academy hero, and five house accent colors; it changes nothing about DSH behaviour, permissions, or settings.
 
 ### [masic-echarts-skill](https://github.com/masic123/masic-echarts-skill) · Agent Skill
 
